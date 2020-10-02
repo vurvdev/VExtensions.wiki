@@ -1,8 +1,8 @@
-#Welcome to the VExtensions wiki!
+# Welcome to the VExtensions wiki!
 
 You will find all of the documentation on the e2, starfallex functions added in this addon, all of the sub-addons and all of the clientside and serverside convars.
 
-##Q & A:
+## Q & A:
 
 ### Is printGlobal safe?
 Yes, printGlobal is perfectly safe. Unlike the chatPrint expression2 extension, it has burst print limits, character max limits and argument limits that can all be customized with the following convars:
