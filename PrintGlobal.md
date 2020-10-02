@@ -11,62 +11,38 @@ printglobal_burst_sv (By default 4 per second)
 
 ## Documentation
 
-### canPrintGlobal()
-Returns -- number
-
+### ![Number](https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Number.png) = canPrintGlobal()
 Desc -- Returns 1 or 0 for whether you can call printGlobal()
 
-### canPrintTo(entity ply)
-Returns -- number
-
+### ![Number](https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Number.png) = canPrintTo(entity ply)
 Desc -- Returns 1 or 0 for whether you can printGlobal to player ply
 
 ### printGlobal(...)
-Returns -- void
-
 Desc -- Prints to everyone's chat, similarly to how chat.addText does, with colors and text that can be organized in any way. First argument can be an array of players
 
 ### printGlobal(array args)
-Returns -- void
-
 Desc -- Prints to everyone's chat using an array of arguments instead of ..., behaves similarly to chat.addText
 
 ### printGlobal(array playersToPrintTo, array args)
-Returns -- void
-
 Desc -- Prints to an array of people's chats using an array of arguments instead of ..., behaves similarly to chat.addText
 
 ### runOnPrintGlobal(number doRunOn)
-Returns -- void
-
 Desc -- Sets the e2 to run on people using the printGlobal function with e2, n being 1 to run and 0 to not run
 
-### printGlobalClk()
-Returns -- number
-
+### ![Number](https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Number.png) = printGlobalClk()
 Desc -- Returns 1 or 0 for whether the e2 chip was triggered by someone using printGlobal on e2
 
-### lastGPrintRaw()
-Returns -- array
-
+### ![Array](https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Array.png) = lastGPrintRaw()
 Desc -- Returns an array of the last printGlobalClk information retrieved
 
-### lastGPrintRaw(entity ply)
-Returns -- array
-
+### ![Array](https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Array.png) = lastGPrintRaw(entity ply)
 Desc -- Returns an array of the last printGlobalClk information retrieved on player ply
 
-### lastGPrintSender()
-Returns -- entity
-
+### ![Entity](https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Entity.png) = lastGPrintSender()
 Desc -- Returns the last player to use printGlobal
 
-### lastGPrintText()
-Returns -- string
-
+### ![String](https://raw.githubusercontent.com/wiki/wiremod/wire/Type-String.png) =  lastGPrintText()
 Desc -- Returns the last text to be sent with printGlobal, the text being merged from all of the strings given.
 
-### lastGPrintText(entity ply)
-Returns -- string
-
+### ![String](https://raw.githubusercontent.com/wiki/wiremod/wire/Type-String.png) = lastGPrintText(entity ply)
 Desc -- Returns the last text to be sent by player ply with printGlobal
