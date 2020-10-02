@@ -17,7 +17,7 @@ Creates a coroutine object to be run with xco:resume()
 ### ![Coroutine](https://raw.githubusercontent.com/wiki/wiremod/wire/Type-ComplexNumber.png) = coroutineRunning()
 Returns the current e2 coroutine running, else nothing
 
-### ![String](https://raw.githubusercontent.com/wiki/wiremod/wire/Type-String.png) coroutine:status()
+### ![String](https://raw.githubusercontent.com/wiki/wiremod/wire/Type-String.png) = coroutine:status()
 Returns a string of the status of the coroutine, 'dead' for finished, 'suspended' for yielded, and 'running' for obvious reasons
 
 ### coroutine:wait(number secondstowait)
