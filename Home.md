@@ -15,5 +15,5 @@ CoroutineCore *should* be safe. I say this because as of now, there is no penalt
 
 Everything else is pretty much 100% safe, there's no way to abuse those functions.
 
-Created by Vurv
+: Created by Vurv
 Message me on discord (363590853140152321) for any questions.
