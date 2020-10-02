@@ -6,7 +6,8 @@ TODO: This page
 
 ## Documentation
 
-E2: 
+E2:
+```golo
 desc("isPlayerInVR(e:)","Returns 1 or 0 for if ply is in VR")
 desc("usingEmptyHandsVR(e:)","Returns 1 or 0 for if ply is using empty hands in VR")
 
@@ -18,8 +19,10 @@ desc("getLeftHandAngVR(e:)","Returns angle of player in VR's left hand")
 
 desc("getRightHandPosVR(e:)","Returns vector position of player in VR's right hand")
 desc("getRightHandAngVR(e:)","Returns angle of player in VR's right hand")
+```
 
 StarfallEx:
+```lua
     --- Returns if the player is in VR.
     -- @param Player player
     -- @shared
@@ -129,3 +132,4 @@ StarfallEx:
 	-- @class hook
     -- @shared
     -- @param Player player, Entity dropped
+```
