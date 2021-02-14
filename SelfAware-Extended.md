@@ -46,7 +46,7 @@ table(
 )
 ```
 
-### ![t] getUserFunctionInfo(![n] mode)
+### ![t] = getUserFunctionInfo(![n] mode)
 Mode is a number that can be used from a list of these constants:
 * ``UDF_FLAT``
 * ``UDF_DNC``
@@ -71,6 +71,48 @@ table(
 )
 ```
 See L167 of selfaware for the TODO status of this function.
+
+### ![t] = getBuiltinFuncInfo(![s] func_name)
+Tries to find function info about a builtin (lua made) function.  
+Returns it in a structure like:
+```python
+table(
+    [1] = "print(...)",
+    [2] = ""
+    [3] = 100
+)
+```
+With [1] being the signature, 2 being the return type, 3 being the opcost.  
+When you pass "*" as the func_name, you get a structure like this, which holds every single builtin function from E2.
+```python
+table(
+    "print(ns)" = array(
+        [1] = "print(ns)",
+        [2] = "",
+        [3] = 100
+    ),
+    "health(e:)" = array(
+        [1] = "health(e:)",
+        [2] = "n",
+        [3] = 5
+    )
+)
+```
+
+### ![t] = getTypeInfo()
+Returns a table containing E2 types information (type ID is used as table key, and type name as the table value).  
+If you need it other way around, just use invert function. (You should cache the result in your E2 for performance.)
+Returns a structure like:
+```python
+table(
+    "xco" = "coroutine",
+    "n" = "number"
+)
+```
+
+### ![n] = deleteUserFunction(![s] func_name)
+Attempts to delete a user-defined function from this E2's context. You must specify a full signature (i.e. "myFunc(e:av)")  
+Returns 0 if the function you passed does not exist, 1 if you successfully deleted it.
 
 
 <!-- Generic Type Icons for VExtensions -->
