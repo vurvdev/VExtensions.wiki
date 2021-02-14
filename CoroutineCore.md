@@ -1,10 +1,13 @@
 Last updated for version v0.3.1
 
 ## Main Info
-This is a sub-addon and full on addon in VExtensions, it adds *coroutines* yes, *lua coroutines* to expression2. These work by isolating user defined functions and allowing the chip to run them in their own scopes.
+This is a sub-addon in VExtensions that adds *coroutines* yes, *lua coroutines*]() to expression2. These work by isolating user defined functions and allowing the chip to run them in their own scopes.  
+From the Garry's Mod Wiki:  
+``Coroutines are similar to threads, however they do not run simultaneously. They offer a way to split up tasks and dynamically pause & resume functions.``  
+This is useful for spreading out multiple functions at once to avoid quota and wait for certain situations.
 
-Basically, you can run separate e2s in e2 that can also do stuff like sleep for a few seconds and yield to avoid quota.
-This should be fully functional and not dangerous. If you find any bugs, please report them to the [**Issues**](https://github.com/Vurv78/VExtensions/issues).
+This should be fully functional and safe  
+If you find any bugs, please report them to the [**Issues**](https://github.com/Vurv78/VExtensions/issues) page.
 
 # Documentation
 
