@@ -95,4 +95,4 @@ if(first()){
     }
 }
 ```
-See a more in-depth example at our [**Discussions**](https://github.com/Vurv78/VExtensions/discussions)
+See more in-depth examples in our [**Discussions**](https://github.com/Vurv78/VExtensions/discussions)
