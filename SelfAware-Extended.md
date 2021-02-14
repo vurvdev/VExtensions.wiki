@@ -15,9 +15,10 @@ Searches for whether a function exists at runtime in an e2, similarly to the #if
 The difference between this and #ifdef is that:
 * This does not allow you to search with names like entity:applyForce(vector)
 * It instead uses a format of applyForce(e:v) or simply "applyForce" to get the first function defined() finds.
-* It also searches for user-defined functions.
-If it finds a user-defined function with the name specified, the function will return 2. <-- This is checked first
-If it finds a builtin (server / lua-added function), the function will return 1.
+* It also searches for user-defined functions.  
+
+If it finds a user-defined function with the name specified, the function will return 2. <-- This is checked first  
+If it finds a builtin (server / lua-added function), the function will return 1.  
 If it finds nothing, it will return 0.
 
 ### ![s] = getFunctionPath(![s] func_name)
