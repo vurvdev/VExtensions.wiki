@@ -1,5 +1,7 @@
 # CoroutineCore wiki
 
+Last updated for version v0.3.1
+
 ## Main Info
 This is a sub-addon and full on addon in VExtensions, it adds *coroutines* yes, *lua coroutines* to expression2. These work by isolating user defined functions and allowing the chip to run them in their own scopes.
 
