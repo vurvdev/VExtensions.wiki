@@ -1,7 +1,7 @@
 ## Welcome to the VExtensions wiki!
 You will find all of the documentation on the E2, StarfallEx functions added in this addon, all of the sub-addons and all of the clientside and serverside convars.
 
-Documentation for Misc functions is below.
+###  Documentation for Misc functions is below.
 
 ## Q & A:
 ### Is printGlobal safe?
