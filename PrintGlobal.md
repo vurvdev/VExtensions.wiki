@@ -1,6 +1,6 @@
 # PrintGlobal Wiki
 
-Last updated for update v0.3.1
+Last updated for version v0.3.1
 
 ## Main info
 This is a sub-addon in VExtensions, it adds several functions that allow you to print to other people's chat with different colors, etc.
