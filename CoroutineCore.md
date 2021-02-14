@@ -66,6 +66,10 @@ Returns the maximum amount of coroutines you can make in a single E2 chip.
 ### ![n] XCO_STACK_MAX
 Returns how many times you can create a coroutine inside of a coroutine. This is to prevent infinite recursion crashes :P
 
+<!-- Generic Type Icons for VExtensions -->
+[e]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Entity.png
+[v]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Vector.png
+[a]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Angle.png
 [t]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Table.png
 [n]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Number.png
 [s]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-String.png
