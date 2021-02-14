@@ -1,0 +1,105 @@
+# Selfaware Extended Wiki
+
+Last updated for version v0.3.1
+
+## Main Info
+This is a part of VExtensions that allows for self-aware behavior for e2s, on steroids.  
+Some example functions that this provides are:
+* A function to retrieve all of the user defined functions in an e2,  
+* A function to retrieve all of the builtin functions on the server, their op costs, names, etc.
+
+# Documentation
+
+## Functions
+
+### ![n] = defined(![s] func_name)
+Searches for whether a function exists at runtime in an e2, similarly to the #ifdef preprocessor.  
+The difference between this and #ifdef is that:
+* This does not allow you to search with names like entity:applyForce(vector)
+* It instead uses a format of applyForce(e:v) or simply "applyForce" to get the first function defined() finds.
+* It also searches for user-defined functions.
+If it finds a user-defined function with the name specified, the function will return 2. <-- This is checked first
+If it finds a builtin (server / lua-added function), the function will return 1.
+If it finds nothing, it will return 0.
+
+### ![s] = getFunctionPath(![s] func_name)
+Searches for a BUILTIN e2 function (created by lua), and if it is found, returns the path to the lua code that created it.  
+This is useful if you ever want to know if a certain function is from vanilla wiremod, or want to look into the source code of a function.
+
+### ![t] = getExtensionsInfo()
+Returns a table of every E2 extension on the server.  
+The structure of the table goes like this:
+```python
+table(
+    "VExtensions" = array(![n] is_enabled, ![s] extension_description),
+    "Blah" = array(0, "A simple extension that does nothing.")
+)
+```
+
+### ![t] = getConstants()
+Returns an e2 table of all of the constants provided by Expression2.
+Table structure:
+```python
+table(
+    "XCO_MAX" = 1000,
+    "XCO_STACK_MAX" = 50
+)
+```
+
+### ![t] getUserFunctionInfo(![n] mode)
+Mode is a number that can be used from a list of these constants:
+* ``UDF_FLAT``
+* ``UDF_DNC``
+Returned table structure for UDF_FLAT:
+```python
+table(
+    "cool_func(e:v)" = array(
+        [1] = ![s] return_type_name
+    ),
+    "bruh()" = array(
+        [1] = "xco"
+    )
+)
+```
+Returned table structure for UDF_DNC:
+```python
+table(
+    "cool_func" = array(
+        [1] = "cool_func(e:v)",
+        [2] = "number"
+    )
+)
+```
+See L167 of selfaware for the TODO status of this function.
+
+
+<!-- Generic Type Icons for VExtensions -->
+[e]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Entity.png
+[v]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Vector.png
+[a]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Angle.png
+[t]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Table.png
+[n]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Number.png
+[s]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-String.png
+[r]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Array.png
+[xco]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-ComplexNumber.png
+
+# Example
+```python
+@name CoroutineCore Example
+@persist Co:coroutine
+if(first()){
+    function thread(){
+        while(1){
+            coroutineWait(5)
+            print("5 seconds have passed")
+        }
+    }
+    Co = coroutine("thread")
+    runOnTick(1)
+}elseif(tickClk()){
+    if(Co:status()!="dead"){
+        Co:resume()
+    }
+}
+```
+See a more in-depth example at our [**Discussions**](https://github.com/Vurv78/VExtensions/discussions)
