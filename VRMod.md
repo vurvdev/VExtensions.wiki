@@ -1,5 +1,3 @@
-# VRMod Core
-
 ## Main Info
 This is an extension for expression2 and starfallex that adds functions that allows you to use VRMod functions
 TODO: This page
