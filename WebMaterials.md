@@ -2,7 +2,7 @@ Last updated for version v0.3.1
 
 ## Main Info
 This is a sub-addon in VExtensions that adds webmaterials (Materials made from images on the web) to be interacted and created by E2.
-This allows you to put Images you find online onto props, EGP image boxes and more. (As long as they're whitelisted, see the whitelist here: ![url-whitelist])
+This allows you to put Images you find online onto props, EGP image boxes and more. (As long as they're whitelisted, see the whitelist here: [url-whitelist])
 
 This should be fully functional and safe  
 If you find any bugs, please report them to the [**Issues**](https://github.com/Vurv78/VExtensions/issues) page.
@@ -14,7 +14,7 @@ If you find any bugs, please report them to the [**Issues**](https://github.com/
 ### ![xwm] = webMaterial(![s] url)
 Creates a webmaterial using the url as the image.  
 It is 512x512 for now, see https://github.com/Vurv78/VExtensions/issues/40 for a tracking issue on when that will be configurable.  
-The url cannot be longer than 2000 characters, and has to fit into the list of whitelisted URLs. See ![url-whitelist].  
+The url cannot be longer than 2000 characters, and has to fit into the list of whitelisted URLs. See [url-whitelist].  
 By default the delay between webmaterial creation is a flat 750 millisecond cooldown. See webMaterialCanCreate.
 
 ### ![xwm] = ![xwl]:egpImageBox(![n] index, ![v2] pos, ![v2] size, ![s] url)
