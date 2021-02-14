@@ -69,15 +69,20 @@ Returns the maximum amount of coroutines you can make in a single E2 chip.
 ### ![n] XCO_STACK_MAX
 Returns how many times you can create a coroutine inside of a coroutine. This is to prevent infinite recursion crashes :P
 
-<!-- Generic Type Icons for VExtensions -->
+<!-- Generic Type Icons / Links for VExtensions v2 -->
 [e]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Entity.png
 [v]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Vector.png
+[v2]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Vector2.png
 [a]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Angle.png
 [t]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Table.png
 [n]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Number.png
 [s]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-String.png
 [r]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Array.png
+[m]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Matrix.png
 [xco]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-ComplexNumber.png
+[xwm]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Matrix.png
+[xwl]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-WireLink.png
+[url-whitelist]: https://github.com/Vurv78/VExtensions/blob/master/lua/entities/gmod_wire_expression2/core/custom/sv_webmaterials.lua#L25 
 
 # Example
 ```python
