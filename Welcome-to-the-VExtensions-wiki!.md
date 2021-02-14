@@ -1,5 +1,4 @@
-# Welcome to the VExtensions wiki!
-You will find all of the documentation on the e2, starfallex functions added in this addon, all of the sub-addons and all of the clientside and serverside convars.
+You will find all of the documentation on the E2, StarfallEx functions added in this addon, all of the sub-addons and all of the clientside and serverside convars.
 
 ## Q & A:
 ### Is printGlobal safe?
