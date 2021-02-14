@@ -73,6 +73,7 @@ Returns how many times you can create a coroutine inside of a coroutine. This is
 [t]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Table.png
 [n]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Number.png
 [s]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-String.png
+[r]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Array.png
 [xco]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-ComplexNumber.png
 
 # Example
