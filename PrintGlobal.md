@@ -19,7 +19,7 @@ printglobal_burst_sv (By default 4 per second) -- Removed since v0.3.0 temporari
 Returns 1 or 0 for whether you can call printGlobal()
 
 ### ![n] = canPrintTo(![e]ply)
-Returns 1 or 0 for whether you can printGlobal to player ply
+Returns 1 or 0 for whether you can printGlobal to player ply, does not keep in mind whether you can printGlobal at all, so you must use this alongside canPrintGlobal to make sure you don't go past the burst limit.
 
 ### printGlobal(...)
 Prints to everyone's chat, similar to how chat.AddText does  
