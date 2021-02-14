@@ -1,5 +1,3 @@
-# CoroutineCore wiki
-
 Last updated for version v0.3.1
 
 ## Main Info
