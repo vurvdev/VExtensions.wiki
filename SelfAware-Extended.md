@@ -29,7 +29,7 @@ Returns a table of every E2 extension on the server.
 The structure of the table goes like this:
 ```python
 table(
-    "VExtensions" = array(![n] is_enabled, ![s] extension_description),
+    "VExtensions" = array(number is_enabled, string extension_description),
     "Blah" = array(0, "A simple extension that does nothing.")
 )
 ```
@@ -52,7 +52,7 @@ Returned table structure for UDF_FLAT:
 ```python
 table(
     "cool_func(e:v)" = array(
-        [1] = ![s] return_type_name
+        [1] = string return_type_name
     ),
     "bruh()" = array(
         [1] = "xco"
