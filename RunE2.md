@@ -30,7 +30,7 @@ This means the function you're trying to call needs to take a table as it's only
 Runs the E2 code given, in the same context of the chip it is called from.  
 Be aware that people can call literally anything inside there, and so you shouldn't allow others to input random code.  
 For example, they could call ``while(1){}`` and kill your chip, or ``concmd`` which would run concommands on YOUR CLIENT.
-This runs in unsafe mode, which means if the code errors (not from cpu usage / ops) it will error the parent chip.
+This runs in unsafe mode, which means if the code errors in any way it will error the parent chip.
 
 ### ![s] = runString(![s] code, ![n] safe_mode)
 This is the same as runString(![s]), however it has an option to run it in safe_mode.  
