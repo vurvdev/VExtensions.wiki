@@ -20,7 +20,7 @@ Returns 1 or 0 for whether you can call printGlobal()
 Returns 1 or 0 for whether you can printGlobal to player ply, does not keep in mind whether you can printGlobal at all, so you must use this alongside canPrintGlobal to make sure you don't go past the burst limit.
 
 ### printGlobal(...)
-Prints to everyone's chat, similar to how chat.AddText does  
+Prints to everyone's chat, similar to how chat.AddText does, using an assortment of vectors and strings.  
 By default prints to everyone, but the first argument may be either:
 A single valid player
 An array of valid players.
