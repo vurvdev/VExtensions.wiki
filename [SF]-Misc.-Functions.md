@@ -1,6 +1,6 @@
 Last updated for version v0.3.2
 
-## Main Info
+# Main Info
 This is the page where all of the documentation on Starfall functions is.
 If you find any bugs, please report them to the [**Issues**](https://github.com/Vurv78/VExtensions/issues) page.
 
