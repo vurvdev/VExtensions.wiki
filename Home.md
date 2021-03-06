@@ -1,28 +1,47 @@
 ## Welcome to the VExtensions wiki!
 You will find all of the documentation on the E2, StarfallEx functions added in this addon, all of the sub-addons and all of the clientside and serverside convars.
 
-## Q & A:
-### Is printGlobal safe?
-Yes, printGlobal is perfectly safe. Unlike the chatPrint expression2 extension, it has burst print limits, character max limits and argument limits that can all be customized with the following convars to prevent net message spam and potentially client crashers.
-```
-printglobal_charmax_sv
-printglobal_argmax_sv
-printglobal_burst_sv -- Going to be deprecated in 0.3.0 for now
-```
-### Is CoroutineCore safe?
-CoroutineCore is safe. In current nightly / future VExtensions 0.3.0, Coroutines have been reworked to be much safer and faster. There's also hard limits on how many coroutines you can have at once to avoid people trying to drain your server's memory.
-
-### Are webmaterials safe?
-You might be wondering whether something that allows people to paste images from the web to props or egp is safe, considering unsafe things like streamcore and PAC3 exist... well, partially. As of now, there is a hard (serverside only) whitelist to make sure people can't grab your ip or make you search for bad links. Even still, people could request bad things that they posted on something like discord, and servers could potentially remove the whitelist. This is why there's a convar to disable webmaterials. ``vex_webmaterials_enabled_cl 0``. See https://github.com/Vurv78/VExtensions/issues/16 for a tracking issue on adding a clientside whitelist to URLs.
-
+## General Q&A:
 ### What can you do with this?
-Check out our **Discussions** for some show-and-tell demos of things created with VExtensions, and feel free to post more there. https://github.com/Vurv78/VExtensions/discussions
+Check out our [Discussions](https://github.com/Vurv78/VExtensions/discussions) for some show-and-tell demos of things created with VExtensions, and feel free to post more there.
 
 ### What are these for?
-E2 was always a pretty cool language and doing Starfall felt like cheating, so why not give some power to E2 to make it feel almost as if it could somewhat stand near SF?
+These are extensions that were never added to E2 or Starfall for a number of reasons. Either the functions didn't want to be added to E2/SF, They can be potentially dangerous, or nobody felt like making them. VExtensions breaks all of this by making it safe with whitelists, being easy to disable, and modular. You aren't going to find an addon that goes through as much effort to add Coroutines to E2.
 
 ### How can I contribute?
-If you feel that you want something to be added to VExtensions, feel free to make a [Discussion](https://github.com/Vurv78/VExtensions/discussions), [Issue](https://github.com/Vurv78/VExtensions/issues) or [Pull Request](https://github.com/Vurv78/VExtensions/pulls) to suggest for something to be added, or to add it yourself. I currently don't really have any styling rules, but please don't use the C syntax that Garry added to GMod. (e.g. /*, !=)
+See [CONTRIBUTING.md](https://github.com/Vurv78/VExtensions/blob/master/CONTRIBUTING.md)
+
+## Safety Q&A:
+This is a general q&a for if you are paranoid about this addon being just another security hole.
+
+### Is printGlobal safe?
+YES.
+
+Unlike the ``chatPrint`` extension, it has burst print limits, character max limits and argument limits that can all be customized with the following ConVars to prevent net message spam and potentially client crashers.
+```
+vex_printglobal_charmax_sv
+vex_printglobal_argmax_sv
+```
+### Is CoroutineCore safe?
+YES.
+
+As of 0.3.0, Coroutines have been reworked to be much safer and faster.
+They are now:
+* Hard limited on how many coroutines you can have at once. (To avoid memory drain)
+* Checked to avoid stack overflows
+* Optimized to leave a tiny memory footprint.
+
+### Are webmaterials safe?
+For the Server, YES, for the Client, 99%.  
+
+I want to disclose that there is currently no clientside whitelist to prevent servers from setting their whitelist to nothing.
+But then again, you shouldn't be on a server like that, and they could abuse your client anyways.  
+If you encounter a server with the whitelist disabled, disable webmaterials with ``vex_webmaterials_enabled_cl 0``.  
+See https://github.com/Vurv78/VExtensions/issues/16 for a tracking issue on adding a clientside whitelist to URLs.
+
+### Is everything else safe?
+Pretty much. The rest of the items in VExtensions are mostly technical.  
+You may want to look into the specific functions yourself and if you find one to be unsafe or intrusive, make an issue.
 
 <!-- Generic Type Icons / Links for VExtensions v2.1 -->
 [e]: https://raw.githubusercontent.com/wiki/wiremod/wire/Type-Entity.png
