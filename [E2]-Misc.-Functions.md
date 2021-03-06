@@ -1,8 +1,6 @@
 ## Misc Function Documentation
 Documentation for functions inside vex_main, which aren't in a large enough category for their own pages.
 
-## Expression2
-
 ### ![xrd] = rangerOffsetManual(![v] pos, ![v] end_pos, ![r] filter)
 Manually does a ranger trace, without using the ranger filter system.  
 Returns the ranger.
